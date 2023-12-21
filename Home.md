@@ -1,1 +1,1 @@
-Welcome to the pyRRG wiki!
+Welcome to the pyRRG wiki! This needs improving and updating, however for now it is a place for all observational catalogue data derived using this algorithm. Please find links in the pages on the side
